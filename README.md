@@ -6,6 +6,16 @@ Runs as a web app and as a browser extension. The extension is the reliable one:
 
 Seven clock faces, each with a dark and a light mode: Basic (LCD), Split-Flap, Retro LED, Terminal, Station, Nocturne and Riviera. They are structurally different faces, not colour swaps — see `design/README.md`.
 
+## Install
+
+Free, no account needed:
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/alarm-clock/pdgdknihfbjgpeaaikknplhnbmjingkn)
+- [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/alarm-clock-with-themes/)
+- [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/alarm-clock/fjogcgikgojbgoejjdmeiddbcgkpdile)
+
+To build and load it yourself, see [Extension](#extension).
+
 ## Development
 
 ```bash
